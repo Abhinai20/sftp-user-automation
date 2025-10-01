@@ -1,0 +1,30 @@
+client-x:
+  uid: 1345
+  access:
+    - path: client-x/input
+      access: RW
+    - path: client-x/output
+      access: RW
+    - path: client-x/something
+      access: RW
+
+client-y:
+  uid: 1346
+  access:
+    - path: client-x/input
+      access: RW
+    - path: client-x/output
+      access: RW
+    - path: client-x/something
+      access: RW
+
+client-z:
+  uid: 1347
+  access:
+    - path: client-x/input
+      access: RW
+    - path: client-x/output
+      access: RW
+    - path: client-x/something
+      access: RW
+

@@ -1,0 +1,118 @@
+client-y:
+  uid: 1347
+  access:
+    - path: client-y/input
+      access: RW
+    - path: client-y/output
+      access: RW
+    - path: client-y/something
+      access: RW
+
+minfy:
+  uid: 3118
+  access:
+    - path: minfy/input
+      access: RW
+    - path: minfy/output
+      access: RW
+    - path: minfy/something
+      access: RW
+
+client-a:
+  uid: 1249
+  access:
+    - path: client-a/a
+      access: RW
+    - path: client-a/b
+      access: RW
+    - path: client-a/c
+      access: RW
+client-c:
+  uid: 2111
+  access:
+    - path: client-c/d
+      access: RW
+    - path: client-c/b
+      access: RW
+    - path: client-c/c
+      access: RW
+client-d:
+  uid: 1879
+  access:
+    - path: client-d/minfy
+      access: RW
+    - path: client-d/aws
+      access: RW
+    - path: client-d/devops
+      access: RW
+client-k:
+  uid: 1880
+  access:
+    - path: client-k/minfy
+      access: RW
+    - path: client-k/aws
+      access: RW
+    - path: client-k/devops
+      access: RW
+client-j:
+  uid: 1885
+  access:
+    - path: client-j/minfy
+      access: RW
+    - path: client-j/aws
+      access: RW
+    - path: client-j/devops
+      access: RW
+
+client-r:
+  uid: 1886
+  access:
+    - path: client-r/minfy
+      access: RW
+    - path: client-r/aws
+      access: RW
+    - path: client-r/devops
+      access: RW
+client-v:
+  uid: 1901
+  access:
+    - path: client-v/minfy
+      access: RW
+    - path: client-v/aws
+      access: RW
+    - path: client-v/devops
+      access: RW
+client-p:
+  uid: 1903
+  access:
+    - path: client-p/minfy
+      access: RW
+    - path: client-p/aws
+      access: RW
+    - path: client-p/devops
+      access: RW
+client-m:
+  uid: 1904
+  access:
+    - path: client-m/minfy
+      access: RW
+    - path: client-m/aws
+      access: RW
+    - path: client-m/devops
+      access: RW
+client-s:
+  uid: 1904
+  access:
+    - path: client-m/minfy
+      access: RW
+    - path: client-m/aws
+      access: RW
+    - path: client-m/devops
+      access: RW
+# create a seperate file for each clients 
+# should not loos the data even when we delete the user
+# group level permission for seperate folders and seperate users
+# client-5b is a home dir. client-5b is a owner user of this folders. user-a and user-b are the child users for client-5b folders
+
+
+      
